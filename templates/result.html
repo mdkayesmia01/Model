@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>Prediction Result</h2>
+        <p class="result-label">{{ label }}</p>
+        <img src="{{ img_path }}" alt="Uploaded Image">
+        <br>
+        <a href="/">🔙 Try Another Image</a>
+    </div>
+</body>
+</html>
